@@ -1,0 +1,11 @@
+{
+  "expo": {
+    // ...rest of existing config if present
+    "ios": {
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "This app requires audio access to play binaural beats.",
+        "NSAudioSessionUsageDescription": "Audio session is needed for binaural beats playback."
+      }
+    }
+  }
+}
